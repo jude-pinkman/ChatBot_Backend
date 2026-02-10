@@ -85,7 +85,3 @@ streamlit run Streamlit_UI.py
 Change `LLM_PROVIDER` in `.env`
 
 ---
-
-## 👤 Author
-**Nischal Aremanda**  
-GitHub: https://github.com/nischalare
